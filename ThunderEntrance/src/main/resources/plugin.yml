@@ -1,0 +1,20 @@
+name: ThunderEntrance
+version: '1.0.0'
+main: ir.thunderentrance.ThunderEntrance
+api-version: '1.21'
+description: Strikes a massive lightning bolt when the VIP player joins the server
+author: ThunderEntrance
+
+commands:
+  thunderentrance:
+    description: Manage ThunderEntrance plugin
+    usage: /thunderentrance <set|remove|list|reload>
+    permission: thunderentrance.admin
+
+permissions:
+  thunderentrance.admin:
+    description: Allows managing ThunderEntrance
+    default: op
+  thunderentrance.vip:
+    description: Triggers thunder effect on join
+    default: false

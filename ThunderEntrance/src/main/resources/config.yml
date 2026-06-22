@@ -1,0 +1,10 @@
+# ThunderEntrance Configuration
+# Add yourself with: /thunderentrance set <yourname>
+
+vip-players: []
+
+# Number of lightning bolts to strike (spread around the player)
+lightning-count: 5
+
+# Delay between each lightning bolt in ticks (20 ticks = 1 second)
+lightning-delay: 3
